@@ -23,7 +23,7 @@ Dành cho các thiết bị chưa được cài đặt hoặc muốn cài đặt
 * [Flash firmware riêng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Flash-firmware-riêng)
 
 Firmware xịn tiết kiệm pin dưới 9mA
-* [**Firmware POWERSAVING tiết kiệm pin**](https://github.com/IoTThinks/EasySkyMesh/blob/main/firmware/README.md) &#128077;&#128077;&#128077;
+* [**Firmware POWERSAVING tiết kiệm pin**](https://github.com/IoTThinks/EasySkyMesh/tree/main?tab=readme-ov-file#1-powersaving-meshcore-firmware) &#128077;&#128077;&#128077;
 
 ### 4. Cấu hình thông số thiết bị
 Dành cho các thiết bị chưa được cấu hình hoặc muốn cấu hình lại
