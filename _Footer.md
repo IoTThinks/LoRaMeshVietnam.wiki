@@ -1,0 +1,1 @@
+Hỗ trợ cộng đồng tại Facebook group [Easy LoRa](https://www.facebook.com/groups/iotthinks).
