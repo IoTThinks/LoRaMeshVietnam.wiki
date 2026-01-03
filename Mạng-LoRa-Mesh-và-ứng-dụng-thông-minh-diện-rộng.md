@@ -1,11 +1,11 @@
-# Mạng LoRa Mesh và ứng dụng chat / cảm biến diện rộng
+# Mạng LoRa Mesh và ứng dụng thông minh diện rộng
 Thông tin về mạng LoRa Mesh cộng đồng cho thiết bị IoT tại Việt Nam.
 - Mạng ngang hàng được xây dựng dựa trên mã nguồn mở MeshCore và góp sức từ cộng đồng.
 - Chuyên cho khối thiết bị IoT
 - Thông tin chung: [Trang chủ MeshCore](https://meshcore.co.uk/), [WiKi MeshCore](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md) và [Gitthub MeshCore](https://github.com/ripplebiz/MeshCore)
 
 ## 1. Mục tiêu
-Thành lập và triển khai mạng LoRa Mesh cộng đồng tầm xa nhằm xây dựng hạ tầng truyền thông không dây ổn định, tiết kiệm năng lượng, phục vụ cho các ứng dụng IoT, đô thị thông minh, nông nghiệp thông minh, quan trắc môi trường, và an ninh giám sát tại Việt Nam.
+Cùng tham gia mạng LoRa Mesh cộng đồng tầm xa nhằm xây dựng hạ tầng truyền thông không dây ổn định, tiết kiệm năng lượng, phục vụ cho các ứng dụng IoT, đô thị thông minh, nông nghiệp thông minh, quan trắc môi trường, và an ninh giám sát tại Việt Nam.
 - Chuẩn LoRa 920-923Mhz theo đúng tần số và công suất theo quy định miễn xin giấy phép của cục Tần số Việt Nam
 - Công nghệ LoRa (Long Range) cho phép truyền dữ liệu ở khoảng cách xa, tiêu thụ năng lượng thấp, phù hợp cho thiết bị cảm biến và trạm IoT.
 - LoRa Mesh mở rộng khả năng kết nối bằng mô hình mạng lưới (mesh), giúp thiết bị có thể truyền tiếp dữ liệu cho nhau, tăng độ phủ sóng và khả năng hoạt động trong điều kiện khó khăn (đồi núi, đô thị dày đặc, không có hạ tầng mạng).
