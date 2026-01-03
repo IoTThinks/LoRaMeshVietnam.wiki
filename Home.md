@@ -4,7 +4,7 @@
 * [Facebook group](https://www.facebook.com/groups/iotthinks)
 
 ### 1. Thông tin chung
-* [Mạng LoRa Mesh và ứng dụng thông minh diện rộng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Mạng-LoRa-Mesh-và-ứng-dụng-thông-minh-diện rộng)
+* [Mạng LoRa Mesh và ứng dụng thông minh diện rộng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Mạng-LoRa-Mesh-và-ứng-dụng-thông-minh-diện-rộng)
 * [Mạng lưới LoRa Mesh tại Việt Nam](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Mạng-lưới-LoRa-Mesh-tại-Việt-Nam)
 * [Tần số sử dụng tại Việt Nam](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 
