@@ -10,7 +10,7 @@
 
 ### 2. Hướng dẫn sử dụng
 Dành cho các thiết bị đã được cài đặt sẵn
-* [Các thiết bị được hỗ trợ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Các-thiết-bị-được-hỗ-trợ)
+* [Nơi bán thiết bị LoRa Mesh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Nơi-bán-thiết-bị-LoRa-Mesh)
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Sử-dụng-ứng-dụng-MeshCore)
 * [Sử dụng Companion](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Sử-dụng-Companion)
 * [Sử dụng Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Sử-dụng-Repeater)
