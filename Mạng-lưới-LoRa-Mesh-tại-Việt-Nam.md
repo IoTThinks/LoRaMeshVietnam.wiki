@@ -27,6 +27,9 @@ Cảm ơn bạn.
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/a9cf4032-0403-4995-82f9-ccaf8c57a957" />
 
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/adc0583e-4908-4b03-b721-438d7233bc80" />
+
+
 ## Pleiku
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/c49c97d9-9161-475f-8c68-4ca036619da3" />
 
