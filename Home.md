@@ -30,6 +30,7 @@ Dành cho các thiết bị chưa được cấu hình hoặc muốn cấu hình
 * [Cấu hình Companion](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Companion)
 * [Cấu hình Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Cấu-hình-Repeater)
 * [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
+* [Xóa vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Xóa-đánh-dấu-vị-trí-repeater-trên-bản-đồ)
 * [Hướng dẫn sử dụng cho các companion T-Deck](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md#4-t-deck-related)
 
 ### 5. Cảm biến tầm xa diện rộng qua LoRa Mesh
