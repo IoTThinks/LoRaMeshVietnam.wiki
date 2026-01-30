@@ -23,6 +23,8 @@ Lưu ý: Chỉ xóa được vị trí repeater từ companion đã đánh dấu
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/769e1cef-b3a7-4a15-8979-96bdb99711d0" /> 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/83ee45cb-1abf-439e-b7fb-1b45b835a3a7" />
 
+- Bạn có thể đánh dấu lại repeater mới tại đây: [Đánh dấu vị trí repeater lên bản đồ](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Đánh-dấu-vị-trí-repeater-lên-bản-đồ)
+
 Enjoy.
 
 
