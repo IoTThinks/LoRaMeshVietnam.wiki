@@ -1,0 +1,1 @@
+Hướng dẫn xóa vị trí repeater trên bản đồ Internet map
