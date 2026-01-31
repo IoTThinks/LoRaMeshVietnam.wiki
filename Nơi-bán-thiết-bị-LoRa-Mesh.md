@@ -1,12 +1,11 @@
 Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 * Bạn có thể hỏi mua tại [IoTThinks.com](https://iotthinks.com/contact-us/) hoặc bất cứ shop nào gần bạn.
-* Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks) hoặc đăng kí thêm [Hỗ trợ LoRa Mesh Việt Nam](https://iotthinks.com/professional-services/#lora-mesh-vietnam).
+* Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
 ### 1. Easy SkyMesh repeater and node
 Đây là thiết bị phù hợp cho người mới bắt đầu.
 * Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/) (Hồ Chí Minh)
 * Được flash sẵn và cấu hình sẵn firmware
-* **Miễn phí** 1 tháng Pro Mesh Support (trị giá 1.2 triệu VND). Chat riêng tư trực tiếp để nhận hỗ trợ cá nhân.
 * Thiết bị node và repeater có thể flash lại firmware để thay thế vai trò node và repeater
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/cd9be5f4-eaf0-4486-850b-ec43c6182f15" />
