@@ -36,6 +36,10 @@ Anten đúng tần số là việc rất quan trọng để truyền tin đi xa.
 * Proe.vn: [Anten Dragino Fiberglass 923Mhz 3dbi NGOÀI TRỜI](https://www.proe.vn/blg-an-040-glass-fiber-outdoor-antenna). Đủ xa 5km không vật cản. Trơ với nắng mưa.
 * HShop.vn: [Anten LoRa 923Mhz dán](https://hshop.vn/anten-lora-915mhz-3-5dbi-70-20mm-ipex-tx915-jks-20-fpc-antenna-ziisor). Đủ xa 1km không vật cản. Phù hợp cho node đeo lên người. 
 
+Lưu ý chọn anten dùng chuẩn SMA.
+
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/ec36b451-8346-49b6-bd45-04fcf3bf1fa8" />
+
 ### 3. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi, BLE và LoRa.
 * PROE.vn (Hồ Chí Minh):  [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3). Giá: **620k/bộ**
