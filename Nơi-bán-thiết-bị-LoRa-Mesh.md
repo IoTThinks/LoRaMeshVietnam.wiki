@@ -43,7 +43,7 @@ Lưu ý chọn anten dùng chuẩn SMA.
 ### 3. Các thiết bị dùng ESP32-S3 và LoRa SX1262
 Các thiết bị này sẽ có hỗ trợ WiFi, BLE và LoRa.
 * PROE.vn (Hồ Chí Minh):  [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3). Giá: **620k/bộ**
-* Shopee Robocentury (Hà Nội): [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062). Giá: **750k/bộ**
+* Shopee [Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116) (Hà Nội): [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062). Giá: **750k/bộ**
 
 ### 4. Các thiết bị dùng ESP32-S3 và LoRa SX1262 có bàn phím
 Các thiết bị này sẽ có bàn phím, dùng firmware riêng và hoạt động độc lập với điện thoại
