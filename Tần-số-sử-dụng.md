@@ -29,7 +29,6 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 * Nhấn vào repeater cần thiết lập, chọn Manage rồi Đăng Nhập
 * Bạn chọn Settings > Radio Settings. 
 * Chọn nút &#8942; > Chọn Vietnam rồi nhấn V để lưu
-* Nhấn Reboot để có hiệu lực
 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/d2a87123-23df-4f31-a367-3f087a92e09f" />
 
@@ -41,10 +40,9 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/897172a6-edf5-4e1a-8b5c-96dd7c9f54f0" />
 
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/21f14cea-cf3c-4801-8a2c-3d7609d0a09c" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/1b606eb0-a12b-42a7-9dcf-251969ffbc01" />
 
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/a492e06b-21e7-4e33-acf6-feaa336a7918" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/4c692a74-12cd-4cf9-bd85-a9095dca48da" />
 
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/493b1993-9fdf-4d9e-b73f-5e25c5bca434" />
-
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/eacbea47-9359-41e0-b89a-7afb56c35561" />
+* Nhấn Reboot để có hiệu lực
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/f5cbd7ca-18f6-4d72-a8ea-73c6a22c02ef" />
