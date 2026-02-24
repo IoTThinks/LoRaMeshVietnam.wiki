@@ -1,10 +1,11 @@
-### Tần số sử dụng
+### Tần số sử dụng - Vietnam (Narrow)
 Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
+* Tên Preset: ****Vietnam (Narrow)****
 * Tần số (Frequency): 920.250 Mhz
-* Băng thông (Bandwidth): 250.9 kHz
-* Spreading factor: 11
-* Coding Rate: 5 (Mặc định). Bạn có thể chỉnh lên 8 để xa hơn 1 chút.
-* Transmit Power: 14dBm (Khuyến nghị)
+* Băng thông (Bandwidth): 62.5 kHz
+* Spreading factor: 8
+* Coding Rate: 5
+* Transmit Power: 22dBm
 
 ### Thiết lập tần số cho node
 Ở node, thiết lập tần số như sau:
@@ -16,9 +17,9 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/10d93369-4f85-4178-b86c-d99d444dbd23" />
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/bbe1515b-ac0f-4301-9713-01f8327988f9" />
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/2bc54009-bb6d-4755-a003-9f5d28f0f4b4" />
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/1d6b60b5-0276-4606-9c6a-0b5f876f1e05" />
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/323dfd0f-5d16-464c-98da-33b72a29971f" />
 
 <img height="512" alt="image" src="https://github.com/user-attachments/assets/89500941-4aba-4515-94d5-001b11c676b1" />
 
