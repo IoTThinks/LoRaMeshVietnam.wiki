@@ -15,13 +15,13 @@ Tần số sử dụng cho mạng LoRa Mesh tại Việt Nam như sau:
 * Sau đó bạn nhấn V ở góc trên phải để Lưu 
 * Nhấn Reboot để có hiệu lực
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/10d93369-4f85-4178-b86c-d99d444dbd23" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/10d93369-4f85-4178-b86c-d99d444dbd23" />
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/2bc54009-bb6d-4755-a003-9f5d28f0f4b4" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/2bc54009-bb6d-4755-a003-9f5d28f0f4b4" />
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/323dfd0f-5d16-464c-98da-33b72a29971f" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/323dfd0f-5d16-464c-98da-33b72a29971f" />
 
-<img height="512" alt="image" src="https://github.com/user-attachments/assets/89500941-4aba-4515-94d5-001b11c676b1" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/89500941-4aba-4515-94d5-001b11c676b1" />
 
 ### Thiết lập tần số cho repeater
 Ở repeater, thiết lập tần số như sau:
