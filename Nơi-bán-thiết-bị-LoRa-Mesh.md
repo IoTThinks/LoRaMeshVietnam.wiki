@@ -2,7 +2,7 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 * Bạn có thể hỏi mua tại [IoTThinks.com](https://iotthinks.com/contact-us/) hoặc bất cứ shop nào gần bạn.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
-### 1. Easy SkyMesh repeater and node
+### 1. IoTThinks.vn
 Đây là thiết bị phù hợp cho người mới bắt đầu.
 * Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/) (Hồ Chí Minh)
 * Được flash sẵn và cấu hình sẵn firmware
@@ -12,7 +12,6 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 
 #### Easy SkyMesh node (màu đỏ bên trái): 
 * Giá 1.1 triệu/node
-* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Thiết bị mang theo người
 * Heltec v3 (LoRa, WiFi, BLE...)
 * Vỏ nhựa đeo chắc chắn
@@ -21,7 +20,6 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 
 #### Easy SkyMesh repeater (có tấm năng lượng mặt trời bên phải): 
 * Giá 1.1 triệu/repeater
-* Chat đặt hàng và mua tại [IoTThinks.com](https://iotthinks.com/)
 * Thiết bị treo lên các điểm cao của tòa nhà hay trên đồi
 * Heltec v3 (LoRa, WiFi, BLE...)
 * Panel năng lượng mặt trời
@@ -40,22 +38,11 @@ Lưu ý chọn anten dùng chuẩn SMA.
 
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/ec36b451-8346-49b6-bd45-04fcf3bf1fa8" />
 
-### 3. Các thiết bị dùng ESP32 và LoRa SX1262
-Các thiết bị này sẽ có hỗ trợ WiFi, BLE và LoRa.
-* PROE.vn (Hồ Chí Minh):  [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3). Giá: **620k/bộ**
-* Shopee [Robocentury](https://shopee.vn/robocentury?page=0&shopCollection=262249116) (Hà Nội): [LilyGo T3 S3 (SX126x)](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062). Giá: **750k/bộ**
+### 3. Proe.vn - Hồ Chí Minh
+* [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3)
+* [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node)
 
-### 4. Các thiết bị dùng ESP32 và LoRa SX1262 có bàn phím
-Các thiết bị này sẽ có bàn phím, dùng firmware riêng và hoạt động độc lập với điện thoại
-* Shopee Robocentury (Hà Nội): [Lilygo T-Deck Plus](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Plus-i.882588972.40423730095), [Lilygo T-Deck Pro](https://shopee.vn/Lilygo-Thiết-bị-công-nghệ-đa-năng-T-Deck-Pro-i.882588972.26842805970)
-
-### 5. Các thiết bị dùng NRF52840 và LoRa SX1262
-Các thiết bị này không hỗ trợ WiFi, chỉ hỗ trợ BLE và LoRa. Tiết kiệm pin hơn.
-* RAK Wireless: [RAK 4631 Starter Kit](https://iotthinks.com/buy/WisMesh-RAK4631-Starter-Kit). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
-* Shopee Robocentury (Hà Nội): [T-Echo](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T-Echo-NRF58240-BME-GNSS-SX1262-915-mhz-i.882588972.41073562721)
-
-### 6. Các thiết bị dùng NRF52840 và LoRa LR1110
-Các thiết bị này không hỗ trợ WiFi, chỉ hỗ trợ BLE và LoRa. Tiết kiệm pin hơn.
-* SeeedStudio: [T1000-e](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html). Giá chưa bao gồm ship và phí nhập khẩu hải quan.
+### 4. Shopee Robocentury - Hà Nội
+* [Thiết bị MeshCore](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 Hãy mua thiết bị và gia nhập mạng cộng đồng LoRa Mesh Vietnam.
