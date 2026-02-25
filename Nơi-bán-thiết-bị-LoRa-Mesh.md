@@ -27,7 +27,14 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 * Pin sạc Li-ion 2500mAh
 * Hộp nhựa chống nước
 
-### 2. Anten LoRa 923Mhz
+### 2. Proe.vn - Hồ Chí Minh
+* [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3)
+* [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node)
+
+### 3. Shopee Robocentury - Hà Nội
+* [Thiết bị MeshCore](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
+
+### 4. Anten LoRa 923Mhz
 Anten đúng tần số là việc rất quan trọng để truyền tin đi xa. Các anten sau đã được test đúng tần số và có mức giá hợp lý.
 * (Tốt-bổ-rẻ) HShop.vn: [Anten LoRa 923Mhz 3.5dBi](https://hshop.vn/ang-ten-lora-915mhz-3-5dbi-195mm-sma-j-tx915-jks-20-glue-rod-antenna-ziisor). Đủ xa 5km không vật cản. Thường dùng với repeater nhỏ gọn.
 * HShop.vn: [Anten Fiberglass 923Mhz 9dBi](https://hshop.vn/anten-lora-915mhz-9dbi-85cm-n-j-connector-tx915-blg-85-fiberglass-antenna-ziisor). Đủ xa 10km không vật cản. Trơ với nắng mưa.
@@ -35,14 +42,5 @@ Anten đúng tần số là việc rất quan trọng để truyền tin đi xa.
 * HShop.vn: [Anten LoRa 923Mhz dán](https://hshop.vn/anten-lora-915mhz-3-5dbi-70-20mm-ipex-tx915-jks-20-fpc-antenna-ziisor). Đủ xa 1km không vật cản. Phù hợp cho node đeo lên người. 
 
 Lưu ý chọn anten dùng chuẩn SMA.
-
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/ec36b451-8346-49b6-bd45-04fcf3bf1fa8" />
-
-### 3. Proe.vn - Hồ Chí Minh
-* [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3)
-* [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node)
-
-### 4. Shopee Robocentury - Hà Nội
-* [Thiết bị MeshCore](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 Hãy mua thiết bị và gia nhập mạng cộng đồng LoRa Mesh Vietnam.
