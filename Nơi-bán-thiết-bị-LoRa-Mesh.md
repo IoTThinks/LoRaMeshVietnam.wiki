@@ -27,20 +27,20 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 * Pin sạc Li-ion 2500mAh
 * Hộp nhựa chống nước
 
-### 2. Proe.vn - Hồ Chí Minh
-* [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3)
-* [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node)
+### 2. Hồ Chí Minh
+* Hshop.vn: [Xiao C3](https://hshop.vn/mach-seeed-studio-xiao-esp32c3-risc-v-with-wi-fi-bluetooth5-0-battery-charge-supported) và mua ở TQ shield [Wio SX1262](https://www.seeedstudio.com/Wio-SX1262-for-XIAO-p-6379.html). Rẻ nhất nhưng ít chân, tiện dùng cho repeater và companion.
+* Proe.vn: [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3) và [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node). Đắt hơn nhưng nhiều chân GPIOs hơn và đa dụng hơn.
 
-### 3. Shopee Robocentury - Hà Nội
-* [Thiết bị MeshCore](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
+### 3. Hà Nội
+* Shopee Robocentury: [Thiết bị MeshCore](https://shopee.vn/robocentury?page=0&shopCollection=262249116)
 
 ### 4. Anten LoRa 923Mhz
 Anten đúng tần số là việc rất quan trọng để truyền tin đi xa. Các anten sau đã được test đúng tần số và có mức giá hợp lý.
-* (Tốt-bổ-rẻ) HShop.vn: [Anten LoRa 923Mhz 3.5dBi](https://hshop.vn/ang-ten-lora-915mhz-3-5dbi-195mm-sma-j-tx915-jks-20-glue-rod-antenna-ziisor). Đủ xa 5km không vật cản. Thường dùng với repeater nhỏ gọn.
-* HShop.vn: [Anten Fiberglass 923Mhz 9dBi](https://hshop.vn/anten-lora-915mhz-9dbi-85cm-n-j-connector-tx915-blg-85-fiberglass-antenna-ziisor). Đủ xa 10km không vật cản. Trơ với nắng mưa.
-* Proe.vn: [Anten Dragino Fiberglass 923Mhz 3dbi NGOÀI TRỜI](https://www.proe.vn/blg-an-040-glass-fiber-outdoor-antenna). Đủ xa 5km không vật cản. Trơ với nắng mưa.
+* (Ngon-bổ-rẻ) HShop.vn: [Anten LoRa 923Mhz 3.5dBi](https://hshop.vn/ang-ten-lora-915mhz-3-5dbi-195mm-sma-j-tx915-jks-20-glue-rod-antenna-ziisor). Đủ xa 5km không vật cản. Thường dùng với repeater nhỏ gọn.
+* (Truyền xa) HShop.vn: [Anten Fiberglass 923Mhz 9dBi](https://hshop.vn/anten-lora-915mhz-9dbi-85cm-n-j-connector-tx915-blg-85-fiberglass-antenna-ziisor). Đủ xa 10km không vật cản. Trơ với nắng mưa. Lưu ý: Nên đổi sang dây nối ngắn hơn.
+* (Truyền rộng) Proe.vn: [Anten Dragino Fiberglass 923Mhz 3dbi NGOÀI TRỜI](https://www.proe.vn/blg-an-040-r-glass-fiber-outdoor-antenna). Đủ xa 5km không vật cản. Trơ với nắng mưa. Lưu ý: Anten này dùng chân RP-SMA, phải dùng [dây nối chuyển đổi](https://hshop.vn/cap-ipex-sma-duc).
 * HShop.vn: [Anten LoRa 923Mhz dán](https://hshop.vn/anten-lora-915mhz-3-5dbi-70-20mm-ipex-tx915-jks-20-fpc-antenna-ziisor). Đủ xa 1km không vật cản. Phù hợp cho node đeo lên người. 
 
-Lưu ý chọn anten dùng chuẩn SMA.
+**Lưu ý chọn anten dùng chuẩn SMA.**
 
-Hãy mua thiết bị và gia nhập mạng cộng đồng LoRa Mesh Vietnam.
+### Hãy mua thiết bị và gia nhập mạng cộng đồng LoRa Mesh Vietnam.
