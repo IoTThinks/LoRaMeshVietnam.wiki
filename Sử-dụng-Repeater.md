@@ -38,7 +38,7 @@ Repeater được quản lý qua sóng LoRa tầm xa từ 1 companion
 * **QUAN TRỌNG**: Nhấn nút &check; để lưu.
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/dc195f4b-f265-4e4c-84ef-b6d42e8a2200" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/528cf2ce-b893-4aae-ae25-bf8cd53fb68b" />
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/a7f73ce2-8640-44cc-882d-9490453b9217" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/d9a3ed19-e1b9-472b-9c7a-b426e731f635" />
 
 * Các lệnh cao cấp hơn sẽ nằm ở CLI
 * Chọn Command Help để xem danh sách các lệnh hỗ trợ. Nhấn vào lệnh muốn thực thi.
