@@ -17,11 +17,11 @@ Sau khi flash firmware cho companion, chúng ta cần cấu hình companion.
 ## Cấu hình companion
 * Đổi tên mong muốn ở ô Name
 * **QUAN TRỌNG**: Nhấn Choose Preset để chọn tần số. Nhấn nút &check; ở góc trên phải để lưu.
-* **QUAN TRỌNG**: Kéo xuống dưới và chọn Vietnam. Nhấn nút &check; ở góc trên phải để lưu.
+* **QUAN TRỌNG**: Kéo xuống dưới và chọn Vietnam (Narrow). Nhấn nút &check; ở góc trên phải để lưu.
 * **QUAN TRỌNG**: Nhấn Reboot để cấu hình tần số có hiệu lực
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/e0d545d0-6c9d-4ce9-a280-653dedef307f" />
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/cc99ec70-d14c-40ac-a6b9-cd6b78f4ea69" />
-<img height="384" alt="image" src="https://github.com/user-attachments/assets/007883f3-bbef-49c3-9568-af5b2437efcc" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/51a96e62-3bcd-40b8-9008-b580cc25d081" />
+<img height="384" alt="image" src="https://github.com/user-attachments/assets/45aa0476-6622-4829-b254-5136f82bebfe" />
 <img height="384" alt="image" src="https://github.com/user-attachments/assets/b2f7bff3-d37e-4fcb-8571-71aa07bc3020" />
 
 Enjoy.
