@@ -29,9 +29,9 @@ Cảm ơn bạn.
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/adc0583e-4908-4b03-b721-438d7233bc80" />
 
-<img height="348" alt="image" src="https://github.com/user-attachments/assets/21d89ae1-7c35-4e28-a0f5-215794702a74" />
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/a90866b6-3b94-49b8-ad77-def327a8b5df" />
 
-<img height="348" alt="image" src="https://github.com/user-attachments/assets/0fac9159-e17b-4233-9237-783f19b2a3f5" />
+<img height="348" alt="image" src="https://github.com/user-attachments/assets/bf07eb5c-573a-4a11-8095-9025f14187b0" />
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/271ab93f-b961-48ff-bd03-d26c7752eedd" />
 
@@ -39,11 +39,3 @@ Cảm ơn bạn.
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/c49c97d9-9161-475f-8c68-4ca036619da3" />
 
 <img height="348" alt="image" src="https://github.com/user-attachments/assets/9c716d22-51d8-43b2-9a41-f4693c4861f4" />
-
-## Đà Nẵng
-Dự kiến tháng 12/2025.
-Bạn có thể gắn repeater đầu tiên?
-
-## Bắc Ninh
-Dự kiến tháng 12/2025
-Bạn có thể gắn repeater đầu tiên?
