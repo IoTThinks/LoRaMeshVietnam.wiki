@@ -1,6 +1,7 @@
-Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
-* Bất cứ shop nào gần bạn hoặc từ hãng ở nước ngoài.
+Các thiết bị sau được hỗ trợ và bạn có thể mua tại bất cứ shop nào gần bạn ở Việt Nam hoặc từ hãng ở nước ngoài.
 * Danh sách các board được hỗ trợ [tại đây](https://meshcore.io/flasher) và thêm board MKE S3 của Hshop.vn
+* Board dùng NRF52 sẽ tiết kiệm pin nhưng mắc hơn.
+* Board dùng ESP32 vẫn tiết kiệm pin nếu dùng [PowerSaving firmware](https://github.com/IoTThinks/EasySkyMesh/releases) và rẻ hơn.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
 ### 1. Hồ Chí Minh
@@ -13,7 +14,7 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 
 ### 3. Nước ngoài
 Mua số lượng ít thông quan bình thường. Ship tới Hà Nội, xong ship đi các nơi khác bằng VNPost hay các hãng shipper Việt Nam.
-* [SeeedStudio](https://www.seeedstudio.com/Meshtastic-Device-c-2463.html): Ship 5 USD, 10 ngày tới Việt Nam.
+* [SeeedStudio](https://www.seeedstudio.com/Meshtastic-Device-c-2463.html): Ship 5 USD, 10 ngày tới Việt Nam. Hay dùng nhất là [Xiao WIO S3](https://www.seeedstudio.com/Wio-SX1262-with-XIAO-ESP32S3-p-5982.html)
 * [Heltec](https://heltec.org/product-category/lora/meshtastic/): Ship 5 USD, 20 ngày tới Việt Nam.
 * [RAK Wireless](https://store.rakwireless.com/collections/meshtastic?ref=IOTTHINKS): Ship 20 USD, 10 ngày tới Việt Nam.
 
