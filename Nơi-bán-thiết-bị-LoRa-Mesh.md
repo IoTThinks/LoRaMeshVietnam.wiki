@@ -1,9 +1,10 @@
 Các thiết bị sau được hỗ trợ và bạn có thể mua tại bất cứ shop nào gần bạn ở Việt Nam hoặc từ hãng ở nước ngoài.
 * Danh sách các board được hỗ trợ [tại đây](https://meshcore.io/flasher) và thêm board MKE S3 của Hshop.vn
-* Board dùng NRF52 sẽ tiết kiệm pin nhưng mắc hơn. Board dùng ESP32S3 vẫn tiết kiệm pin nếu dùng [PowerSaving firmware](https://github.com/IoTThinks/EasySkyMesh/releases) và rẻ hơn.
+* Board dùng NRF52 sẽ tiết kiệm pin nhưng mắc hơn. 
+* Board dùng ESP32S3 vẫn tiết kiệm pin nếu dùng [PowerSaving firmware](https://github.com/IoTThinks/EasySkyMesh/releases) và rẻ hơn.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
-**LƯU Ý: CHỌN BOARD VÀ ANTEN DÙNG TẦN SỐ 920-923MHZ**
+**LƯU Ý: CHỌN BOARD VÀ ANTEN DÙNG TẦN SỐ 920-923MHZ hay AS923**
 
 ### 1. Hồ Chí Minh
 * Proe.vn - Tiện nhất: [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3) và [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node). Đắt hơn nhưng nhiều chân GPIOs hơn và đa dụng hơn.
