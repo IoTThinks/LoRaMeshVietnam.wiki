@@ -4,7 +4,7 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 
 ### 1. Hồ Chí Minh
 * Hshop.vn: [Xiao C3 - Rẻ nhất](https://hshop.vn/mach-seeed-studio-xiao-esp32c3-risc-v-with-wi-fi-bluetooth5-0-battery-charge-supported), [Xiao S3](https://hshop.vn/mach-seeed-studio-xiao-esp32s3) và [Xiao NRF52 - Tiết kiệm pin nhất và có đo pin](https://hshop.vn/mach-seeed-studio-xiao-nrf52840-supports-arduino-circuitpython-bluetooth-5-0-with-onboard-antenna) . Sau đó, mua ở TQ shield [Wio SX1262](https://www.seeedstudio.com/Wio-SX1262-for-XIAO-p-6379.html). Rẻ nhất nhưng ít chân, tiện dùng cho repeater và companion.
-* Hshop.vn: [MKE S3](https://hshop.vn/mach-phat-trien-mke-k01-esp32-s3-dev-kit) và Ra02sh SX1262](https://hshop.vn/mach-mke-m24-ra-01sh-lora-module). ơHướng dẫn nối chân pin cho MeshCore](https://github.com/IoTThinks/MeshCore/blob/PowerSaving-v17/variants/mke_s3/platformio.ini#L12)
+* Hshop.vn: [MKE S3](https://hshop.vn/mach-phat-trien-mke-k01-esp32-s3-dev-kit) và [Ra02sh SX1262](https://hshop.vn/mach-mke-m24-ra-01sh-lora-module). [Hướng dẫn nối chân pin cho MeshCore](https://github.com/IoTThinks/MeshCore/blob/PowerSaving-v17/variants/mke_s3/platformio.ini#L12)
 * Proe.vn: [Heltec V3 923Mhz](https://www.proe.vn/wifi-lora-32-v3) và [Heltec V4 923Mhz](https://www.proe.vn/wifi-lora-32-v4-esp32s3-sx1262-lora-node). Đắt hơn nhưng nhiều chân GPIOs hơn và đa dụng hơn.
 
 ### 2. Hà Nội
