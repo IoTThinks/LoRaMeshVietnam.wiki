@@ -1,5 +1,6 @@
 Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 * Bất cứ shop nào gần bạn hoặc từ hãng ở nước ngoài.
+* Danh sách các board được hỗ trợ [tại đây](https://meshcore.io/flasher) và thêm board MKE S3 của Hshop.vn
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
 ### 1. Hồ Chí Minh
