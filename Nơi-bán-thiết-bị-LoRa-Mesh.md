@@ -1,5 +1,5 @@
 Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
-* Bất cứ shop nào gần bạn hoặc từ hãng.
+* Bất cứ shop nào gần bạn hoặc từ hãng ở nước ngoài.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
 ### 1. Hồ Chí Minh
@@ -10,7 +10,13 @@ Các thiết bị sau được hỗ trợ và có thể mua tại Việt Nam.
 ### 2. Hà Nội
 * Shopee Robocentury: [Lilygo T3S3](https://shopee.vn/Lilygo-Kit-ph%C3%A1t-tri%E1%BB%83n-T3-S3-Epaper-SX1262-915mhz-i.882588972.28642775062)
 
-### 3. Anten LoRa 923Mhz
+### 3. Nước ngoài
+Mua số lượng ít thông quan bình thường. Ship tới Hà Nội, xong ship đi các nơi khác bằng VNPost hay các hãng shipper Việt Nam.
+* [SeeedStudio](https://www.seeedstudio.com/Meshtastic-Device-c-2463.html): Ship 5 USD, 10 ngày tới Việt Nam.
+* [Heltec](https://heltec.org/product-category/lora/meshtastic/): Ship 5 USD, 20 ngày tới Việt Nam.
+* [RAK Wireless](https://store.rakwireless.com/collections/meshtastic?ref=IOTTHINKS): Ship 20 USD, 10 ngày tới Việt Nam.
+
+### 4. Anten LoRa 923Mhz
 Anten đúng tần số là việc rất quan trọng để truyền tin đi xa. Các anten sau đã được test đúng tần số và có mức giá hợp lý.
 * (Ngon-bổ-rẻ) HShop.vn: [Anten LoRa 923Mhz 3.5dBi](https://hshop.vn/ang-ten-lora-915mhz-3-5dbi-195mm-sma-j-tx915-jks-20-glue-rod-antenna-ziisor). Đủ xa 5km không vật cản. Thường dùng với repeater nhỏ gọn.
 * (Truyền xa) HShop.vn: [Anten Fiberglass 923Mhz 9dBi](https://hshop.vn/anten-lora-915mhz-9dbi-85cm-n-j-connector-tx915-blg-85-fiberglass-antenna-ziisor). Đủ xa 10km không vật cản. Trơ với nắng mưa. Lưu ý: Nên đổi sang dây nối ngắn hơn.
