@@ -1,7 +1,6 @@
 Các thiết bị sau được hỗ trợ và bạn có thể mua tại bất cứ shop nào gần bạn ở Việt Nam hoặc từ hãng ở nước ngoài.
 * Danh sách các board được hỗ trợ [tại đây](https://meshcore.io/flasher) và thêm board MKE S3 của Hshop.vn
-* Board dùng NRF52 sẽ tiết kiệm pin nhưng mắc hơn.
-* Board dùng ESP32 vẫn tiết kiệm pin nếu dùng [PowerSaving firmware](https://github.com/IoTThinks/EasySkyMesh/releases) và rẻ hơn.
+* Board dùng NRF52 sẽ tiết kiệm pin nhưng mắc hơn. Board dùng ESP32S3 vẫn tiết kiệm pin nếu dùng [PowerSaving firmware](https://github.com/IoTThinks/EasySkyMesh/releases) và rẻ hơn.
 * Nhận hỗ trợ tại [Cộng đồng Easy LoRa](https://www.facebook.com/groups/iotthinks).
 
 **LƯU Ý: CHỌN BOARD VÀ ANTEN DÙNG TẦN SỐ 920-923MHZ**
