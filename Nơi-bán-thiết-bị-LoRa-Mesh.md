@@ -16,8 +16,8 @@ Các thiết bị sau được hỗ trợ và bạn có thể mua tại bất c�
 
 ### 3. Nước ngoài
 Mua số lượng ít thông quan bình thường. Ship tới Hà Nội, xong ship đi các nơi khác bằng VNPost hay các hãng shipper Việt Nam.
-* [SeeedStudio](https://iotthinks.com/easyskymesh/#recommended-meshcore-devices): Ship 5 USD, 10 ngày tới Việt Nam. Trong link có mã giảm giá!
-* [RAK Wireless](https://iotthinks.com/easyskymesh/#recommended-meshcore-devices): Ship 20 USD, 10 ngày tới Việt Nam. Trong link có mã giảm giá!
+* [SeeedStudio](https://iotthinks.com/easyskymesh/#recommended-meshcore-devices): Ship 5 USD, 10 ngày tới Việt Nam. **Trong link có mã giảm giá!**
+* [RAK Wireless](https://iotthinks.com/easyskymesh/#recommended-meshcore-devices): Ship 20 USD, 10 ngày tới Việt Nam. **Trong link có mã giảm giá!**
 * [Heltec](https://heltec.org/product-category/lora/meshtastic/): Ship 5 USD, 20 ngày tới Việt Nam. Hay dùng nhất là [Heltec v3](https://heltec.org/project/wifi-lora-32-v3/) và [Heltec v4.3](https://heltec.org/project/wifi-lora-32-v4/).
 
 ### 4. Anten LoRa 923Mhz
