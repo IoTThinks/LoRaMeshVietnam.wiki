@@ -5,12 +5,12 @@
 
 ### 1. Thông tin chung
 * [Mạng LoRa Mesh và ứng dụng thông minh diện rộng](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Mạng-LoRa-Mesh-và-ứng-dụng-thông-minh-diện-rộng)
-* [Mạng lưới LoRa Mesh tại Việt Nam](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Mạng-lưới-LoRa-Mesh-tại-Việt-Nam)
+* [Mạng lưới LoRa Mesh tại Việt Nam](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Mạng-lưới-LoRa-Mesh-tại-Việt-Nam) &#128077; &#128077; &#128077;
 * [Tần số sử dụng tại Việt Nam](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Tần-số-sử-dụng)
 
 ### 2. Hướng dẫn sử dụng
 Dành cho các thiết bị đã được cài đặt sẵn
-* [Nơi bán thiết bị LoRa Mesh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Nơi-bán-thiết-bị-LoRa-Mesh) &#128077;
+* [Nơi bán thiết bị LoRa Mesh](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Nơi-bán-thiết-bị-LoRa-Mesh) &#128077; &#128077; &#128077;
 * [Sử dụng ứng dụng MeshCore](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Sử-dụng-ứng-dụng-MeshCore)
 * [Sử dụng Companion](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Sử-dụng-Companion)
 * [Sử dụng Repeater](https://github.com/IoTThinks/LoRaMeshVietnam/wiki/Sử-dụng-Repeater)
